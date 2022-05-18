@@ -1,4 +1,4 @@
-# Sprint 1
+## Características
 Fecha Desde: 16/05/2022   
 Fecha Hasta: 27/05/2022   
 Se establecen los días Miércoles y Viernes para realizar las dailys
