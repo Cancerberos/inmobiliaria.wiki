@@ -21,6 +21,8 @@ Se asignan las primeras issues
 
    - Diseño de entidades que componen el dominio (con sus value objects, relaciones y propiedades principales).
 
+   - Generales | I+D de tecnologías a utilizar: dentro de la aplicacion de ejemplo SimpleApp, se ha logrado persistir en la base de datos PostgreSQL.
+
 - Que vamos a hacer en los próximos días?
    - Generales | Definición de Product BackLog
    - Generales | I+D de tecnologías a utilizar
