@@ -25,7 +25,7 @@ Se asignan las primeras issues
    - Generales | Definición de Product BackLog
    - Generales | I+D de tecnologías a utilizar
 
-- Que impedimentos surgieron?
+- Que impedimentos surgieron?   
 Surgen varios errores al momento de seguir el proyecto de ejemplo (SimpleApp). Mucha prueba y error que nos hace perder el tiempo.
 
 ### 20/05/2022
