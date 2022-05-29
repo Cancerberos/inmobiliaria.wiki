@@ -48,8 +48,11 @@ Surgen varios errores al momento de seguir el proyecto de ejemplo (SimpleApp). M
 
 ### 27/05/2022
 - Que hicimos?
+   - I+D de tecnologías a utilizar: Haciendo pruebas de persistencia,  investigación del framework apache ISIS
 - Que vamos a hacer en los próximos días?
+   - I+D de tecnologías a utilizar: Vamos a seguir con la pruebas de persistencia.  
 - Que impedimentos surgieron?
+   - Desconocimiento del framework nos hace avanzar lentamente.
 
 ## Review
 
