@@ -1,0 +1,40 @@
+## Características
+Fecha Desde: 30/05/2022   
+Fecha Hasta: 10/06/2022   
+Se establecen los días Martes y Jueves para realizar las dailys
+   
+## Planning
+### Fecha: 30/05/2022   
+
+### Sprint Backlog
+[Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/2)
+
+## Daily 
+### 31/05/2022
+- Que hicimos?
+- Que vamos a hacer en los próximos días?
+- Que impedimentos surgieron?   
+
+### 02/06/2022
+- Que hicimos?
+- Que vamos a hacer en los próximos días?
+- Que impedimentos surgieron?
+
+### 07/06/2022
+- Que hicimos?
+- Que vamos a hacer en los próximos días?
+- Que impedimentos surgieron?
+
+### 09/06/2022
+- Que hicimos?
+- Que vamos a hacer en los próximos días?
+- Que impedimentos surgieron?
+
+## Review
+### 10/06/2022
+- Que hicimos bien?
+- Que debemos mejorar?
+- Que aprendimos?
+
+## Retro
+### 10/06/2022
