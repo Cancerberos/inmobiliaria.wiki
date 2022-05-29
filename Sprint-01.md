@@ -70,3 +70,4 @@ Surgen varios errores al momento de seguir el proyecto de ejemplo (SimpleApp). M
 
 ## Retro
 ### 29/05/2022
+Planificamos en el sprint cinco tareas para realizar, de las cuales cuatro finalizamos y solo una no la pudimos finalizar ([Generales | I+D de tecnologías a utilizar](https://github.com/Cancerberos/inmobiliaria/issues/4)). Esta tarea la pasaremos al siguiente sprint.
