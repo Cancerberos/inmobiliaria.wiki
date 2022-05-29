@@ -55,5 +55,18 @@ Surgen varios errores al momento de seguir el proyecto de ejemplo (SimpleApp). M
    - Desconocimiento del framework nos hace avanzar lentamente.
 
 ## Review
+### 29/05/2022
+- Que hicimos bien?
+   - Trabajo en equipo
+   - Planificación del backlog de producto
+   - Cumplimos la ceremonias de scrum
+   - Nos integramos con la herramienta Git
+- Que debemos mejorar?
+   - Comprensión Framework apache ISIS
+- Que aprendimos?
+   - Utilizar Git
+   - Actualizar la sintaxis/nomenclatura utilizada en el codigo
+   - Trabajar en equipo en contexto de desarrollo de un sistema siguiendo la metodología Ágil.
 
 ## Retro
+### 29/05/2022
