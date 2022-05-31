@@ -5,6 +5,8 @@ Se establecen los días Martes y Jueves para realizar las dailys
    
 ## Planning
 ### Fecha: 30/05/2022   
+Ingresan al sprint las primeras issues donde se comenzaran a codificar las primeras Entidades.
+Seguimos con la issue #4 porque es necesario seguir con investigacion de la funcionalidad de framework.
 
 ### Sprint Backlog
 [Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/2)
