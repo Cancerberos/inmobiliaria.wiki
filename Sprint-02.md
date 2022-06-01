@@ -14,8 +14,23 @@ Seguimos con la issue #4 porque es necesario seguir con investigacion de la func
 ## Daily 
 ### 31/05/2022
 - Que hicimos?
+Armado de entornos a utilizar  
+ABM Inmobiliaria   
+ABM Usuarios   
+ABM Inmuebles   
+Clases Paramétricas del Sistema  
+I+D Tecnologías a utilizar   
+
 - Que vamos a hacer en los próximos días?
+ABM Inmobiliaria   
+ABM Usuarios   
+ABM Inmuebles   
+Clases Paramétricas del Sistema  
+I+D Tecnologías a utilizar   
+
 - Que impedimentos surgieron?   
+Continua el aprendizaje del framework Apache ISIS.   
+Recolección de información para configurar Apache Tomcat
 
 ### 02/06/2022
 - Que hicimos?
