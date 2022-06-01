@@ -19,7 +19,7 @@ ABM Inmobiliaria
 ABM Usuarios   
 ABM Inmuebles   
 Clases Paramétricas del Sistema  
-I+D Tecnologías a utilizar   
+I+D Tecnologías a utilizar: Ya pudimos persistir en la base de datos. Se logro comprender un poco mas la dinámica del framework.   
 
 - Que vamos a hacer en los próximos días?
 ABM Inmobiliaria   
