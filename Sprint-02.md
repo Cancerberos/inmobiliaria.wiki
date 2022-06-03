@@ -34,8 +34,24 @@ Recolección de información para configurar Apache Tomcat
 
 ### 02/06/2022
 - Que hicimos?
+Armado de entornos a utilizar: Se instalo Apache Tomcat. Falta configuración de puertos en el router.  
+ABM Inmobiliaria: Se comenzó con el desarrollo.   
+ABM Usuarios: Se persistió la clase en la base de datos.    
+ABM Inmuebles: Se comenzó con el desarrollo de la clase.    
+Clases Paramétricas del Sistema: Dividimos las clases paramétricas separadas por bloques de funcionalidades.  
+I+D Tecnologías a utilizar: Ya pudimos persistir en la base de datos. Se logro comprender un poco mas la dinámica del framework.   
+
 - Que vamos a hacer en los próximos días?
+Armado de entornos a utilizar: Terminar la configuración de la red.   
+ABM Inmobiliaria: Se realizar el desarrollo de las clases paramétricas intervinientes   
+ABM Usuarios: Se realizar el desarrollo de las clases paramétricas intervinientes   
+ABM Inmuebles: Se realizar el desarrollo de las clases paramétricas intervinientes   
+Clases Paramétricas del Sistema: Se realizar el desarrollo de las clases paramétricas intervinientes  
+I+D Tecnologías a utilizar: Tarea permanente de aprendizaje del framework.   
+
 - Que impedimentos surgieron?
+Falta tiempo.   
+
 
 ### 07/06/2022
 - Que hicimos?
