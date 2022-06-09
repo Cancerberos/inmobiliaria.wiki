@@ -33,7 +33,7 @@ Continua el aprendizaje del framework Apache ISIS.
 Recolección de información para configurar Apache Tomcat
 
 ### 02/06/2022
-- Que hicimos?
+- Que hicimos?   
 Armado de entornos a utilizar: Se instalo Apache Tomcat. Falta configuración de puertos en el router.  
 ABM Inmobiliaria: Se comenzó con el desarrollo.   
 ABM Usuarios: Se persistió la clase en la base de datos.    
@@ -54,8 +54,23 @@ Falta tiempo.
 
 
 ### 07/06/2022
-- Que hicimos?
+- Que hicimos?   
+Debido a que se había realizado una planificación austera con los tiempos en las tareas asignadas, estas fueron realizadas en menos tiempo de lo previsto; dando lugar a que en el tiempo restante del sprint, el equipo, decide agregar las tareas de creación de las clases restante intervinientes en el sistema.
+Armado de entornos a utilizar: Finalizada. Resta realizar una prueba.  
+ABM Inmobiliaria: Finalizada.  
+ABM Usuarios: Finalizada.   
+ABM Inmuebles: Finalizada.   
+Clases Paramétricas del Sistema: Falta la clase EstadoAviso y AvisoContacto.
+ABM Clientes: Finalizda.
+ABM Avisos: En Proceso.
+
+I+D Tecnologías a utilizar: Ya pudimos persistir en la base de datos. Se logro comprender un poco mas la dinámica del framework. Tenemos que enfocarnos ahora en la parte de la Vista.   
+
 - Que vamos a hacer en los próximos días?
+Clases Paramétricas del Sistema: Falta la clase EstadoAviso y AvisoContacto.
+ABM Clientes: Finalizda.
+ABM Avisos: En Proceso.
+
 - Que impedimentos surgieron?
 
 ### 09/06/2022
