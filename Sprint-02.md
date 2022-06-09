@@ -63,20 +63,27 @@ ABM Inmuebles: Finalizada.
 Clases Paramétricas del Sistema: Falta la clase EstadoAviso y AvisoContacto.
 ABM Clientes: Finalizda.
 ABM Avisos: En Proceso.
-
 I+D Tecnologías a utilizar: Ya pudimos persistir en la base de datos. Se logro comprender un poco mas la dinámica del framework. Tenemos que enfocarnos ahora en la parte de la Vista.   
 
 - Que vamos a hacer en los próximos días?
 Clases Paramétricas del Sistema: Falta la clase EstadoAviso y AvisoContacto.
-ABM Clientes: Finalizda.
+ABM Clientes: Finalizada.
 ABM Avisos: En Proceso.
 
 - Que impedimentos surgieron?
 
 ### 09/06/2022
-- Que hicimos?
-- Que vamos a hacer en los próximos días?
-- Que impedimentos surgieron?
+- Que hicimos?   
+Clases Paramétricas del Sistema: Clase EstadoAviso y AvisoContacto. Finalizada.   
+ABM Clientes: Finalizada.   
+ABM Avisos: En Proceso. Finalizada.  
+Agregamos en el atributo direccion de tipo Dirección a las clases Clientes, Inmobiliaria e Inmueble. Finalizada.  
+
+- Que vamos a hacer en los próximos días?   
+Mapeo de relaciones entre las clases.   
+
+- Que impedimentos surgieron?   
+
 
 ## Review
 ### 10/06/2022
