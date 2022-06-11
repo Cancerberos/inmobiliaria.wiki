@@ -100,4 +100,7 @@ Gestión del codigo con distintas ramas y Pull Requests con GitHub.
 Mejor entendimiento con el framework Apache ISIS.
 
 ## Retro
-### 10/06/2022
+### 10/06/2022   
+En la medida que vamos avanzando en el entendimiento del framework, tenemos mejores herramientas para planificar las tareas. Aun así es una tarea pendiente seguir mejorando a este entendimiento, ya que nos falta la parte de relaciones de clases, IU, etc.   
+En este sprint planificamos cinco tareas al principio, pero en medio del sprint, agregamos dos mas porque nos sobraba tiempo. Con estas ultimas clases agregadas, finalizado la etapa de persistencia de datos en la base de datos.   
+Ademas, finalizamos el armado del entorno para hosting de la aplicacion. Quedando para el próximo sprint la prueba del mismo.   
