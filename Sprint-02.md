@@ -88,8 +88,16 @@ Mapeo de relaciones entre las clases.
 ## Review
 ### 10/06/2022
 - Que hicimos bien?
+Si bien planificamos de menos la persistencia de las clases en la base de datos, pudimos replanificar y ajustar, en medio del sprint, agregando el resto de las clases que nos faltaban del dominio, pudiendo finalizar con lo planeado, dando un gran avance en el proyecto.   
+
 - Que debemos mejorar?
+Puntualidad en las ceremonias.   
+Rigurosidad en cumplir con las tareas asignadas para llegar al objetivo del sprint.   
+
 - Que aprendimos?
+Mejorar las habilidades del trabajo en grupo.   
+Gestión del codigo con distintas ramas y Pull Requests con GitHub.
+Mejor entendimiento con el framework Apache ISIS.
 
 ## Retro
 ### 10/06/2022
