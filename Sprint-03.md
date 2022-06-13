@@ -1,0 +1,54 @@
+## Características
+Fecha Desde: 13/06/2022   
+Fecha Hasta: 24/06/2022   
+Se establecen los días Martes y Jueves para realizar las dailys
+   
+## Planning
+### Fecha: 13/06/2022   
+Ingresan al sprint las primeras issues donde se comenzaran a codificar las primeras Entidades.
+Seguimos con la issue #4 porque es necesario seguir con investigacion de la funcionalidad de framework.
+
+### Sprint Backlog
+[Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/3)
+
+## Daily 
+### 14/06/2022
+- Que hicimos?
+
+- Que vamos a hacer en los próximos días?
+
+- Que impedimentos surgieron?   
+
+### 16/06/2022
+- Que hicimos?   
+
+- Que vamos a hacer en los próximos días?
+
+- Que impedimentos surgieron?
+
+
+### 21/06/2022
+- Que hicimos?   
+
+- Que vamos a hacer en los próximos días?
+
+- Que impedimentos surgieron?
+
+### 23/06/2022
+- Que hicimos?   
+
+- Que vamos a hacer en los próximos días?   
+
+- Que impedimentos surgieron?   
+
+
+## Review
+### 24/06/2022
+- Que hicimos bien?
+
+- Que debemos mejorar?
+
+- Que aprendimos?
+
+## Retro
+### 23/06/2022   
