@@ -13,11 +13,15 @@ Seguimos con la issue #4 porque es necesario seguir con investigacion de la func
 
 ## Daily 
 ### 14/06/2022
-- Que hicimos?
+- Que hicimos?   
+Empezamos con las tareas asignadas en el equipo.   
 
-- Que vamos a hacer en los próximos días?
+- Que vamos a hacer en los próximos días?   
+Vamos a seguir trabajando en las tareas que cada integrante del equipo tiene Asignada.   
 
 - Que impedimentos surgieron?   
+Ningun impedimento.   
+
 
 ### 16/06/2022
 - Que hicimos?   
