@@ -1,6 +1,7 @@
 ## Características
 Fecha Desde: 13/06/2022   
-Fecha Hasta: 24/06/2022   
+Fecha Hasta: 24/06/2022  
+Por los siguientes dos Sprints el Scrum Master va a ser @dario4732   
 Se establecen los días Martes y Jueves para realizar las dailys
    
 ## Planning
