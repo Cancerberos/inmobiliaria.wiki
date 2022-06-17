@@ -25,10 +25,13 @@ Ningun impedimento.
 
 ### 16/06/2022
 - Que hicimos?   
+Seguimos trabajando sobre las tareas asignadas.   
 
-- Que vamos a hacer en los próximos días?
+- Que vamos a hacer en los próximos días?   
+Desarrollo de UI de Inmobiliaria, Cliente y Menú Principal.   
 
-- Que impedimentos surgieron?
+- Que impedimentos surgieron?   
+No tuvimos impedimentos para  realizar las tareas asignadas.  
 
 
 ### 21/06/2022
