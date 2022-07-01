@@ -46,20 +46,25 @@ Desarrollo de UI de Inmobiliaria, Cliente y Menú Principal.
 No tuvimos impedimentos para  realizar las tareas asignadas.  
 
 ### 23/06/2022
-- Que hicimos?   
+- Que hicimos?  
+Estuvimos abocados a otras materias de la carrera.   
 
 - Que vamos a hacer en los próximos días?   
+Retomar las tareas asignadas.  
 
 - Que impedimentos surgieron?   
+Falta de tiempo por los finales de otras materias.  
 
 
 ## Review
 ### 24/06/2022
-- Que hicimos bien?
+- Que hicimos bien?  
+Asignamos bien las tares.  
 
-- Que debemos mejorar?
+- Que debemos mejorar?  
 
-- Que aprendimos?
+- Que aprendimos?  
 
 ## Retro
 ### 23/06/2022   
+Este sprint se asignaron las tareas para la planificacion,pero el equipo estuvo abocado a otras materias del cuatrimestre. Por lo tanto se pasaran las tareas de este sprint al siguiente.  
