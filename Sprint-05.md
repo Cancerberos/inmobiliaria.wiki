@@ -4,7 +4,8 @@ Fecha Hasta: 22/07/2022
 Se establecen los días Martes y Jueves para realizar las dailys
    
 ## Planning
-### Fecha: 11/07/2022   
+### Fecha: 11/07/2022      
+Se retoman las tareas del Sprint anterior.   
 
 ### Sprint Backlog
 [Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/5)
