@@ -35,16 +35,21 @@ Falta de tiempo por los finales de otras materias.
 
 ### 05/07/2022
 - Que hicimos?   
-  
+El equipo se tomo vaciones,se retomara  las tareas en el proximo Sprint   
+
 - Que vamos a hacer en los próximos días?   
- 
-- Que impedimentos surgieron?      
+El equipo sigue de vacaciones   
+
+- Que impedimentos surgieron?  
+    
   
 
 ### 07/07/2022
 - Que hicimos?  
+El equipo se tomo vaciones,se retomara  las tareas en el proximo Sprint   
 
 - Que vamos a hacer en los próximos días?   
+El equipo sigue de vacaciones   
 
 - Que impedimentos surgieron?   
  
@@ -59,5 +64,6 @@ Falta de tiempo por los finales de otras materias.
 - Que aprendimos?  
 
 ## Retro
-### 08/07/2022   
+### 08/07/2022  
+En este sprint se dedico tiempo al estudio de finales del cuatrimestre y finalizado el mismo el equipo se toma descanso.
   
