@@ -22,11 +22,11 @@ Ejemplos de la documentación no surten los efectos deseados en nuestro proyecto
 
 ### 14/07/2022
 - Que hicimos?  
-
+I+D de relaciones de clases.
 - Que vamos a hacer en los próximos días?   
-
+I+D de Maven + Apache ISIS
 - Que impedimentos surgieron?   
-
+Ejemplos de la documentación no surten los efectos deseados en nuestro proyecto.
 
 ### 19/07/2022
 - Que hicimos?   
