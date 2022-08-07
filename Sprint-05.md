@@ -30,29 +30,38 @@ Ejemplos de la documentación no surten los efectos deseados en nuestro proyecto
 
 ### 19/07/2022
 - Que hicimos?   
+I+D de relaciones de clases.
 
 - Que vamos a hacer en los próximos días?   
+I+D de Maven + Apache ISIS
 
 - Que impedimentos surgieron?  
+Idem.
     
   
 
 ### 21/07/2022
 - Que hicimos?  
+I+D de relaciones de clases.
 
-- Que vamos a hacer en los próximos días?   
+- Que vamos a hacer en los próximos días?  
+I+D de Maven + Apache ISIS 
 
 - Que impedimentos surgieron?   
+Idem.
  
 
 
 ## Review
 ### 22/07/2022
 - Que hicimos bien?  
+---
 
-- Que debemos mejorar?  
+- Que debemos mejorar?   
+---
 
-- Que aprendimos?  
+- Que aprendimos?   
+---
 
 ## Retro
 ### 22/07/2022  
