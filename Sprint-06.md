@@ -12,8 +12,13 @@ Fecha Hasta: 21/08/2022
 ## Daily 
 ### 09/08/2022
 - Que hicimos?   
+Definimos la estrategia a utilizar en la vista. Nos enfocaremos en los ViewModels.   
+
 - Que vamos a hacer en los próximos días?   
+Comenzar con el desarrollo de ViewModels de las clases del dominio que tiene relaciones uno a muchos.   
+
 - Que impedimentos surgieron?   
+Ninguno.   
 
 ### 11/08/2022
 - Que hicimos?  
