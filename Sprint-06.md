@@ -22,13 +22,24 @@ Ninguno.
 
 ### 11/08/2022
 - Que hicimos?  
+Avanzamos en el desarrollo un primer ViewModel de Localidad, el cual nos va a servir como "plantilla" para los que necesitaremos en el resto de la aplicacion.    
+
 - Que vamos a hacer en los próximos días?   
+Seguiremos avanzando en el resto del ViewModel para finalizarlo.    
+
 - Que impedimentos surgieron?   
+Ninguno.   
 
 ### 16/08/2022
 - Que hicimos?   
+Se finalizaron los ViewModels de Localidad.   
+
 - Que vamos a hacer en los próximos días?   
+Se realizaran los ViewModels de Direccion y Clientes.   
+
 - Que impedimentos surgieron?    
+Ninguno.   
+
 
 ### 18/08/2022
 - Que hicimos?  
