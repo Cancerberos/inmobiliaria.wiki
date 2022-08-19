@@ -35,7 +35,7 @@ Ninguno.
 Se finalizaron los ViewModels de Localidad.   
 
 - Que vamos a hacer en los próximos días?   
-Se realizaran los ViewModels de Direccion y Clientes.   
+Se realizaran los ViewModels de Dirección y Clientes.   
 
 - Que impedimentos surgieron?    
 Ninguno.   
@@ -43,9 +43,13 @@ Ninguno.
 
 ### 18/08/2022
 - Que hicimos?  
-- Que vamos a hacer en los próximos días?  
-- Que impedimentos surgieron?    
+Se finalizo el ViewModel de Dirección y esta en proceso el de Clientes.   
 
+- Que vamos a hacer en los próximos días?  
+Se realizaran los ViewModels de Clientes, Inmobiliarias y Usuarios.   
+
+- Que impedimentos surgieron?    
+Ninguno.   
 
 ## Review
 ### 21/08/2022
