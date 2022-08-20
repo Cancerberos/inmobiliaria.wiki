@@ -52,12 +52,16 @@ Se realizaran los ViewModels de Clientes, Inmobiliarias y Usuarios.
 Ninguno.   
 
 ## Review
-### 21/08/2022
+### 19/08/2022
 - Que hicimos bien?  
----
+Realizamos un buen análisis e investigación de las necesidades del proyecto en este punto, en cuanto a relacionar las vistas con las relaciones entre clases. tuvimos que aprender sobre ViewModels y Mixins, además de la manera de mapear las clases.   
+
 - Que debemos mejorar?   
----
+Realizar la investigación de los temas que no se saben en forma grupal y no individual.   
+
 - Que aprendimos?   
----   
+Se comprendió un poco mas la manera en que trabaja el framerwork.   
+  
 ## Retro
-### 21/08/2022  
+### 19/08/2022  
+Al tener la necesidad de aprender sobre ViewModels, se ocupo la mayor parte del tiempo en el aprendizaje de los mismo y solo se realizaron los abms de Provincias, Localidades y Direcciones, quedando el resto para el próximo sprint.   
