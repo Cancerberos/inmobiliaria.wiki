@@ -1,8 +1,8 @@
 ## Características
 Fecha Desde: 22/08/2022   
 Fecha Hasta: 02/09/2022  
+Se establecen los días Martes y Jueves para realizar las dailys   
 
-   
 ## Planning
 ### Fecha: 22/08/2022      
 
