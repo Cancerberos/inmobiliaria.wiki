@@ -12,10 +12,13 @@ Se establecen los días Martes y Jueves para realizar las dailys
 ## Daily 
 ### 23/08/2022
 - Que hicimos?   
+Seguimos con IU de las issues planificadas para este sprint.  
 
 - Que vamos a hacer en los próximos días?   
+Continuar con las IUs de este sprint.   
 
 - Que impedimentos surgieron?   
+Ninguno.   
 
 ### 25/08/2022
 - Que hicimos?  
