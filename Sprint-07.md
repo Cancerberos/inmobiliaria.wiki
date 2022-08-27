@@ -22,10 +22,13 @@ Ninguno.
 
 ### 25/08/2022
 - Que hicimos?  
+Seguimos con IU de las issues planificadas para este sprint.  
 
 - Que vamos a hacer en los próximos días?   
+Continuar con las IUs de este sprint.   
 
 - Que impedimentos surgieron?   
+Ninguno.   
 
 ### 30/08/2022
 - Que hicimos?   
