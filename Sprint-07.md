@@ -42,18 +42,25 @@ Ninguno.
 
 ### 01/09/2022
 - Que hicimos?  
+Seguimos con los ajustes en las UIs correspondientes a este sprint.   
 
 - Que vamos a hacer en los próximos días?  
+Seguir con las issues del sprint.   
 
 - Que impedimentos surgieron?    
 
 ## Review
 ### 02/09/2022
 - Que hicimos bien?  
+Buena coordinación en las tareas.   
 
 - Que debemos mejorar?   
+Mas dedicación a las tareas.   
+Mejor comprensión de la documentación de Apache ISIS.   
 
 - Que aprendimos?   
   
 ## Retro
 ### 02/09/2022  
+Se trabajaron en las issues planificadas, las cuales no sean han finalizado todas. Estas últimas van a pasar al próximo sprint.   
+
