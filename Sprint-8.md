@@ -60,6 +60,6 @@ Ninguno
 - Que aprendimos?   
   
 ## Retro
-### 02/09/2022  
+### 16/09/2022  
   
 
