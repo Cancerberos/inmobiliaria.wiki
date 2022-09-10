@@ -22,13 +22,15 @@ Ninguno
 
 ### 08/09/2022
 - Que hicimos?  
-
+Se testean las API provistas por el framework y se analiza las que van a ser necesarias usar.   
+Se investiga el plugin gmap3 para agregar mapas a las direcciones.  
+Se sigue mejorando y adaptando, de acuerdo a las respuestas del framework, la UI.  
 
 - Que vamos a hacer en los próximos días?   
-  
+Seguiremos trabajando en las clases asignadas dentro del equipo.  
 
 - Que impedimentos surgieron?   
- 
+Ninguno. 
 
 ### 13/09/2022
 - Que hicimos?   
