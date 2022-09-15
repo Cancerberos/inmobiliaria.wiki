@@ -39,10 +39,10 @@ Se trabajo sobre el testeo de  herramientas para incluir mapas e imagenes, lo cu
 Se pudo lograr que el framework nos muestre las entidades relacionas en la vista de la administracion de la entidad proncipal.  
 
 - Que vamos a hacer en los próximos días?   
- 
+Vamos a seguir trabajando en las Entidades Asignadas
 
 - Que impedimentos surgieron?    
-
+Ninguno
 
 ### 15/09/2022
 - Que hicimos?  
