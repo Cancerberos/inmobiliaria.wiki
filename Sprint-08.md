@@ -70,6 +70,7 @@ Importantes mejoras en el entendimiento del comportamiento del Framework Apache 
 ## Retro
 ### 16/09/2022  
 
-Gracias  a los avances del manejo del framework  hemos logrado plasmar en la vista lo que se ha dise
+Gracias  a los avances en el manejo del framework, hemos logrado plasmar en la vista, lo que se ha diseñado; tarea que antes no nos era posible llevar acabo.  
+
   
 
