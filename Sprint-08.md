@@ -46,24 +46,30 @@ Ninguno
 
 ### 15/09/2022
 - Que hicimos?  
- 
+Se trabajo sobre las entidades TipoCaracteristicas, TipoUnidad e Inmueble.  
+
 
 - Que vamos a hacer en los próximos días?  
- 
+Seguir con el ABM de Inmuebles.  
 
 - Que impedimentos surgieron?    
+Ninguno
 
 ## Review
 ### 16/09/2022
 - Que hicimos bien?  
- 
+Le logramos dar forma al  Aggregate (Clientes, Localidades y Provincias) tanto en la vista como en el modelo, para tomarlo como referencia para el resto del proyecto.   
 
 - Que debemos mejorar?   
-   
+Debemos mejorar la distribucion de las tareas para avanzar de mejor manera.  
+
 
 - Que aprendimos?   
+Importantes mejoras en el entendimiento del comportamiento del Framework Apache isis  
   
 ## Retro
 ### 16/09/2022  
+
+Gracias  a los avances del manejo del framework  hemos logrado plasmar en la vista lo que se ha dise
   
 
