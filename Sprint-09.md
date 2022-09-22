@@ -19,14 +19,14 @@ Se comenzo con el diseño de la App Inmobiliario.
 - Que vamos a hacer en los próximos días?   
 Se continua con la entidad de Inmueble.  
 En el sitio web se hara el logueo y la home  
-Se comensara con la construccion del login de la App
+Se comenzara con la construccion del login de la App
 - Que impedimentos surgieron?   
 Ninguno
 
 ### 22/09/2022
 - Que hicimos?  
 Se sigue trabajando sobre las entidades asignadas  
-Se sigue con el diseño de la pagiona web  
+Se sigue con el diseño de la pagina web  
 se sigue trabajando sobre la App.  
 - Que vamos a hacer en los próximos días?   
 Se sigue sobre los proyectos de Inmobiliaria
