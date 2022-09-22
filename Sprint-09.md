@@ -25,10 +25,14 @@ Ninguno
 
 ### 22/09/2022
 - Que hicimos?  
-
+Se sigue trabajando sobre las entidades asignadas  
+Se sigue con el diseño de la pagiona web  
+se sigue trabajando sobre la App.  
 - Que vamos a hacer en los próximos días?   
+Se sigue sobre los proyectos de Inmobiliaria
 
 - Que impedimentos surgieron?   
+Ninguno.  
 
 ### 27/09/2022
 - Que hicimos?   
