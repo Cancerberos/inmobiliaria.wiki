@@ -56,6 +56,7 @@ I+D de Apache Shiro para configurar la seguridad de la Aplicacion y suplantar la
 Segir avanzanzando sobre las tareas asignadas.   
 
 - Que impedimentos surgieron?    
+Ninguno  
 
 ## Review
 ### 30/09/2022
