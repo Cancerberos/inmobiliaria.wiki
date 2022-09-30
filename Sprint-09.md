@@ -35,17 +35,25 @@ Se sigue sobre los proyectos de Inmobiliaria
 Ninguno.  
 
 ### 27/09/2022
-- Que hicimos?   
+- Que hicimos?  
+Comenzamos con las entidades TipoOperaciones,EstadoAviso y Aviso.  
+Avanzamos sobre la UI de la Aplicacion movil.  
+I+D de Apache Shiro para configurar la seguridad de la Aplicacion y suplantar las entidad usuario creada en la Aplicacion.  
 
 - Que vamos a hacer en los próximos días?   
+Segir avanzanzando sobre las tareas asignadas.  
 
 - Que impedimentos surgieron?    
+Ninguno  
 
 ### 29/09/2022
 - Que hicimos?  
-
+Continuamos con las entidades TipoOperaciones,EstadoAviso y Aviso.  
+Se sigue avanzando sobre la UI de la Aplicacion movil.  
+I+D de Apache Shiro para configurar la seguridad de la Aplicacion y suplantar las entidad usuario creada en la Aplicacion.  
 
 - Que vamos a hacer en los próximos días?  
+Segir avanzanzando sobre las tareas asignadas.   
 
 - Que impedimentos surgieron?    
 
