@@ -61,14 +61,20 @@ Ninguno
 ## Review
 ### 30/09/2022
 - Que hicimos bien?  
-
+Dividir las tareas  
+Trabajo en equipo  
 - Que debemos mejorar?   
-
+Dedicar mas tiempo.  
 
 - Que aprendimos?   
+Manejo de Imagenes y seguridad con Apache Shiro.  
   
 ## Retro
 ### 30/09/2022  
+Continuamos con el desarrollo en el Backend de Apache isis.  
+Se esta configurando la seguridad que provee el framework para la aplicacion.  
+Se comenzo con la App desarrollada en Flutter.  
+Se comenzo con la Web en Angular.  
 
 
   
