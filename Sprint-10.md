@@ -16,56 +16,56 @@ Continuamos con las entidades TipoOperaciones, EstadoAviso y Aviso.
 Se sigue avanzando sobre la UI de la Aplicación móvil.  
 Se envía email a los creadores del framework (Apache Shiro) para consultarle si tienen una versión compatible con la versión de Apache ISIS (2.0.0-M7). Quedamos a la espera de la respuesta para determinar como se continuará con la seguridad de la aplicación.   
 
+Que vamos a hacer en los próximos días?    
+Seguir avanzando sobre las tareas asignadas.  
+
+
+Que impedimentos surgieron?    
+Ninguno   
+
+06/10/2022  
+Que hicimos?  
+
+
 Que vamos a hacer en los próximos días?  
-Seguir avanzando sobre las tareas asignadas.
 
 
 Que impedimentos surgieron?  
-Ninguno
+Ninguno.  
 
-06/10/2022
-Que hicimos?
-
-
-Que vamos a hacer en los próximos días?
+11/13/2022  
+Que hicimos?    
 
 
-Que impedimentos surgieron?
-Ninguno.
-
-11/13/2022
-Que hicimos?
+Que vamos a hacer en los próximos días?  
 
 
-Que vamos a hacer en los próximos días?
+Que impedimentos surgieron?  
+Ninguno  
 
-
-Que impedimentos surgieron?
-Ninguno
-
-13/10/2022
-Que hicimos?
+13/10/2022  
+Que hicimos?  
 
   
 
-Que vamos a hacer en los próximos días?
+Que vamos a hacer en los próximos días?  
 
   
   
 
-Que impedimentos surgieron?
-Ninguno
+Que impedimentos surgieron?  
+Ninguno  
 
-Review
-14/10/2022
-Que hicimos bien?
-
-
-Que debemos mejorar?
+Review  
+14/10/2022   
+Que hicimos bien?  
 
 
-Que aprendimos?
+Que debemos mejorar?  
 
 
-Retro
+Que aprendimos?  
+
+
+Retro  
 14/10/2022
