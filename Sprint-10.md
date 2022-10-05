@@ -4,12 +4,12 @@ Fecha Hasta: 14/10/2022
 Scrum Master: Manuel Castillo.    
 Se establecen los días Martes y Jueves para realizar las dailys  
 
-Planning
+Planning  
 Fecha: 03/10/2022  
 Sprint Backlog  
 [Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/10)  
 
-Daily
+Daily  
 04/10/2022  
 Que hicimos?    
 Continuamos con las entidades TipoOperaciones, EstadoAviso y Aviso.  
