@@ -25,10 +25,15 @@ Ninguno
 
 06/10/2022  
 Que hicimos?  
-
+Se terminan las tareas en Aviso, EstadoAviso y TipoOperacion.  
+Seguimos a la espera de la respuesta del email enviado a los responsables de Apache Shiro.  
+Se avanzó en el desarrollo de login, avisoContacto, listado y detalle de avisos en la app Web (sin consumir, aun, los datos del backend).  
+Se avanzó en el listado y la vista de detalle de avisos en la app móvil.  
 
 Que vamos a hacer en los próximos días?  
-
+Desarrollo de las entidades de Usuario, EstadoContacto y AvisoContacto.  
+Mejoras funcionales en la lectura de Blob y generación de carrusel en app Web.  
+Formulario de consulta e ImagePicker para app móvil.  
 
 Que impedimentos surgieron?  
 Ninguno.  
