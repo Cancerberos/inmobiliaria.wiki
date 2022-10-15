@@ -1,0 +1,58 @@
+Características  
+Fecha Desde: 17/10/2022  
+Fecha Hasta: 28/10/2022  
+Scrum Master: Manuel Castillo.  
+Se establecen los días Martes y Jueves para realizar las dailys  
+
+Planning  
+Fecha: 17/10/2022  
+Sprint Backlog  
+[Sprint backlog definido en la planning](https://github.com/Cancerberos/inmobiliaria/milestone/11)  
+
+Daily  
+18/10/2022  
+Que hicimos?  
+
+Que vamos a hacer en los próximos días?  
+
+Que impedimentos surgieron?  
+
+Ninguno  
+
+20/10/2022  
+Que hicimos?  
+
+Que vamos a hacer en los próximos días?  
+
+Que impedimentos surgieron?  
+
+Ninguno.  
+
+25/10/2022  
+Que hicimos?  
+
+Que vamos a hacer en los próximos días?  
+
+Que impedimentos surgieron?  
+
+Ninguno  
+
+27/10/2022
+Que hicimos?  
+
+Que vamos a hacer en los próximos días?  
+ 
+Que impedimentos surgieron?  
+
+Ninguno
+
+Review
+28/10/2022  
+Que hicimos bien?  
+
+Que debemos mejorar?  
+ 
+Que aprendimos?  
+
+Retro
+28/10/2022   
