@@ -40,23 +40,25 @@ Ninguno.
 
 11/13/2022  
 Que hicimos?    
-
+Se finalizan las entidades Usuario, EstadoContacto y AvisoContacto.  
+Se logra leer imágenes a partir de un Blob y se genera carrusel de imágenes en versión Web.  
+Se avanza con formulario de consulta desde App móvil. 
 
 Que vamos a hacer en los próximos días?  
-
+Investigación para:  
+- Agregar botones en listados BackOffice.
+- Agregar mejoras estéticas con Bottstrap.
+- Mejoras de rendimiento gráfico.  
 
 Que impedimentos surgieron?  
 Ninguno  
 
 13/10/2022  
 Que hicimos?  
-
-  
+Se sigue con tareas de mejoras.    
 
 Que vamos a hacer en los próximos días?  
-
-  
-  
+Tareas generales y de investigación.    
 
 Que impedimentos surgieron?  
 Ninguno  
@@ -64,13 +66,15 @@ Ninguno
 Review  
 14/10/2022   
 Que hicimos bien?  
-
+Buena planificación y distribución de tareas.  
+Se consiguió avanzar todo lo presupuestado.  
 
 Que debemos mejorar?  
+Mejor coordinación en las ceremonias.  
 
-
-Que aprendimos?  
-
+Que aprendimos?   
+Mejor manejo de Swagger y componentes de las distintas plataformas.  
 
 Retro  
 14/10/2022
+Consideramos que el avance ha sido satisfactorio y hemos mejorado el manejo de las tecnologías asociadas al proyecto.
