@@ -2,7 +2,7 @@ Características
 Fecha Desde: 17/10/2022  
 Fecha Hasta: 28/10/2022  
 Scrum Master: Manuel Castillo.  
-Se establecen los días Martes y Jueves para realizar las dailys  
+Se establecen los días Martes y Jueves para realizar las daily.  
 
 Planning  
 Fecha: 17/10/2022  
@@ -11,12 +11,13 @@ Sprint Backlog
 
 Daily  
 18/10/2022  
-Que hicimos?  
+Que hicimos?    
+Presentamos avance del proyecto al profesor.  
 
 Que vamos a hacer en los próximos días?  
+Se generarán las APIs para accesos remotos, tanto de la app móvil como de la app web.  
 
 Que impedimentos surgieron?  
-
 Ninguno  
 
 20/10/2022  
