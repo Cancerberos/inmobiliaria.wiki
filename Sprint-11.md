@@ -22,11 +22,13 @@ Ninguno
 
 20/10/2022  
 Que hicimos?  
+Se da de alta servicio userValidation().  
 
 Que vamos a hacer en los próximos días?  
+Se seguirá trabajando sobre el resto de servicios.  
+Se implementarán las vistas que llamarán los servicios que se están desarrollando.  
 
-Que impedimentos surgieron?  
-
+Que impedimentos surgieron?
 Ninguno.  
 
 25/10/2022  
