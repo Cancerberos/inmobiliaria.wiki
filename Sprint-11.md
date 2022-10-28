@@ -33,20 +33,25 @@ Ninguno.
 
 25/10/2022  
 Que hicimos?  
+Se consume adecuadamente el servicio de validación de usuario en la aplicación web.  
+Consumo, del mismo, en la aplicación móvil está en desarrollo.  
 
 Que vamos a hacer en los próximos días?  
+Se desarrollará el consumo del servicio de Avisos, en ambas vistas.  
+I+D de la implementación de plugin para reportes en Excel y PDF.  
 
 Que impedimentos surgieron?  
-
 Ninguno  
 
 27/10/2022
 Que hicimos?  
+Se continúa con las mismas tareas que en la daily anterior.  
 
 Que vamos a hacer en los próximos días?  
+Se desarrollará el consumo del servicio de Avisos, en ambas vistas.  
+I+D de la implementación de plugin para reportes en Excel y PDF.  
  
 Que impedimentos surgieron?  
-
 Ninguno
 
 Review
