@@ -57,10 +57,16 @@ Ninguno
 Review
 28/10/2022  
 Que hicimos bien?  
+Logramos avances importantes en conectividad desde los 2 front hacia el backend.  
+Se hizo una demo al profesor.
+Se coordinó de buena forma la asignación de tareas.  
 
 Que debemos mejorar?  
+Queda por afinar detalles en cuanto al consumo de las APIs (entregan la información por separado y se quiere mostrar junta).  
  
 Que aprendimos?  
+Consumir los servicios generados por Apache ISIS.
 
 Retro
 28/10/2022   
+Se sigue avanzando según lo presupuestado y con las funcionalidades en las 3 plataformas.
