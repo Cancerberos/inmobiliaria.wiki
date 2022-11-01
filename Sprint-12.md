@@ -31,7 +31,7 @@ Que vamos a hacer en los próximos días?
 
 Que impedimentos surgieron?  
 
-10/11/2022
+10/11/2022  
 Que hicimos?  
 
 Que vamos a hacer en los próximos días?  
