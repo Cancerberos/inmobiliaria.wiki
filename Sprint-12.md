@@ -12,17 +12,25 @@ Sprint Backlog
 Daily  
 01/11/2022  
 Que hicimos?    
+Se realizaron ajustes en el servicio de Avisos por Id.   
 
 Que vamos a hacer en los próximos días?  
+Se seguirá con la creacion de reportes.   
+Desde los distintos frontends continuar consumiendo los servicios del backend que faltan.   
 
 Que impedimentos surgieron?  
+Ninguno.   
 
 03/11/2022  
 Que hicimos?  
+En el backend, se sigue con el desarrollo de reportes.   
+en los frontends, consumo de APIs relacionadas con Avisos.   
 
 Que vamos a hacer en los próximos días?  
+Seguiremos con esas tareas.   
 
 Que impedimentos surgieron?
+Ninguno.   
 
 08/11/2022  
 Que hicimos?  
