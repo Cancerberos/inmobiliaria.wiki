@@ -44,10 +44,10 @@ Mesas de examenes.
 
 10/11/2022  
 Que hicimos?  
-Estos días estuvieron destinados al estudio de otras materias por mesas de examen.  
+Se esta desarrollando la entidad Consulta de Aviso en el Apache ISIS.
 
 Que vamos a hacer en los próximos días?  
-Retomaremos las issues planificadas del sprint.   
+Continuar con el desarrollo de la entidad Consulta Avisos y desarrollar los servicios para consumir en el backend.   
 
 Que impedimentos surgieron?  
 Mesas de exámenes.   
