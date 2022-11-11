@@ -34,17 +34,23 @@ Ninguno.
 
 08/11/2022  
 Que hicimos?  
+Estos días estuvieron destinados al estudio de otras materias por mesas de examen.  
 
 Que vamos a hacer en los próximos días?  
+Retomaremos las issues planificadas del sprint.   
 
 Que impedimentos surgieron?  
+Mesas de examenes.   
 
 10/11/2022  
 Que hicimos?  
+Estos días estuvieron destinados al estudio de otras materias por mesas de examen.  
 
 Que vamos a hacer en los próximos días?  
- 
+Retomaremos las issues planificadas del sprint.   
+
 Que impedimentos surgieron?  
+Mesas de exámenes.   
 
 Review
 11/11/2022  
