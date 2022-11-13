@@ -15,7 +15,7 @@ Que hicimos?
 Se realizaron ajustes en el servicio de Avisos por Id.   
 
 Que vamos a hacer en los próximos días?  
-Se seguirá con la creacion de reportes.   
+Se seguirá con la creación de reportes.   
 Desde los distintos frontends continuar consumiendo los servicios del backend que faltan.   
 
 Que impedimentos surgieron?  
@@ -24,7 +24,7 @@ Ninguno.
 03/11/2022  
 Que hicimos?  
 En el backend, se sigue con el desarrollo de reportes.   
-en los frontends, consumo de APIs relacionadas con Avisos.   
+En los frontends, consumo de APIs relacionadas con Avisos.   
 
 Que vamos a hacer en los próximos días?  
 Seguiremos con esas tareas.   
@@ -55,10 +55,12 @@ Mesas de exámenes.
 Review
 11/11/2022  
 Que hicimos bien?  
+Se trabajo según lo planificado.   
 
 Que debemos mejorar?  
- 
+
 Que aprendimos?  
 
 Retro
 11/11/2022   
+Se avanzaron satisfactoriamente (a pesar de tener mesas de exámenes), en las tareas planificadas.   
