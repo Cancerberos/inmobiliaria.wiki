@@ -12,17 +12,23 @@ Sprint Backlog
 Daily  
 15/11/2022  
 Que hicimos?    
+Se finalizo el consumo del API de avisoContactoAdd hacia el BackOffice.   
+Se continuan con las issues pertenecientes a los reportes en el BackOffice y en las issues de la AppMobile.   
 
 Que vamos a hacer en los próximos días?  
+Continuar con las issues planificadas.   
 
 Que impedimentos surgieron?  
+Parciales y recuperatorios.   
 
 17/11/2022  
 Que hicimos?  
+Se avanzaron en las issues planificadas.   
 
 Que vamos a hacer en los próximos días?  
 
 Que impedimentos surgieron?
+Recuperatorios en otras materias.   
 
 22/11/2022  
 Que hicimos?  
