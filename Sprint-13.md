@@ -32,10 +32,15 @@ Recuperatorios en otras materias.
 
 22/11/2022  
 Que hicimos?  
+Se creo un usuario para el consumo de las apis en el backend.   
+En la App Mobile se crearon los modelos de datos y se consumen los servicios gets contra el backend.   
+En la App Web se modifico el usuario de conexion a las apis del backen por el creado anteriormente.   
 
 Que vamos a hacer en los próximos días?  
+Continuaremos con las issues planificadas.   
 
 Que impedimentos surgieron?  
+Ninguno.   
 
 24/11/2022  
 Que hicimos?  
