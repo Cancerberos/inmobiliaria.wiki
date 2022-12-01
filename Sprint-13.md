@@ -44,14 +44,20 @@ Ninguno.
 
 24/11/2022  
 Que hicimos?  
+Se avanzo con la puesta en marcha de la edición de inmuebles de la App Mobile.   
+Hubo progresos en el Backend con los reportes del sistema.   
+Demo al profesor.   
 
 Que vamos a hacer en los próximos días?  
+Seguir con las mismas tareas.   
 
 Que impedimentos surgieron?  
+Ninguno.   
 
 Review
 25/11/2022  
 Que hicimos bien?  
+Se realizo satisfactoriamente la demo al profesor para cerrar la cursada, lo que nos permitió poder realizar la presentación del proyecto final.   
 
 Que debemos mejorar?  
 
@@ -59,3 +65,4 @@ Que aprendimos?
 
 Retro
 25/11/2022   
+En este sprint se puso en foco la finalización y estabilización de algunas issues para realizar la Demo al profesor que determino que podamos realizar la presentación del sistema a fin de año.   
