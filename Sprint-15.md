@@ -12,11 +12,15 @@ Sprint Backlog
 Daily  
 13/12/2022  
 Que hicimos?    
-Se realizaron las tareas planificadas.   
+Ajustes los deploys de backoffice y sitio front-end de Angular.   
+En la appmobile se esta trabajando en el alta del inmueble.   
 
 Que vamos a hacer en los próximos días?  
+Continuar con las tareas asignadas.   
 
 Que impedimentos surgieron?  
+En el despliegue del sitio front-end de Angular surgió un inconveniente con la política CORS para el consumo de las apis del back-end de Apache ISIS.   
+No están funcionando los reportes desplegados en AWS.   
 
 15/12/2022  
 Que hicimos?  
