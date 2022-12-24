@@ -57,6 +57,7 @@ Ninguno.
 
 Review
 23/12/2022  
+El día de hoy se realizó la presentación final del trabajo, el cual fue exitosa.   
 
 Que debemos mejorar?  
 
@@ -64,3 +65,4 @@ Que aprendimos?
 
 Retro
 23/12/2022   
+Hemos finalizado satisfactoriamente el trabajo.  Objetivo cumplido luego de un arduo trabajo realizado este año con mucho sacrificio y responsabilidad.   
