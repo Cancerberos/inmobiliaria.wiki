@@ -24,24 +24,36 @@ No están funcionando los reportes desplegados en AWS.
 
 15/12/2022  
 Que hicimos?  
+Modificaciones en el backoffice reportes con Jasper Report
+Ajustes en consumos de servicios de las apis desde los fronts-ends
 
 Que vamos a hacer en los próximos días?  
+Continuar con los issues planeadas.
 
 Que impedimentos surgieron?
+Ninguno. 
 
 20/12/2022  
 Que hicimos?  
+Deployar a AWS ajustes realizados en backoffice y web.  
+Modificacion en inmuebles en AppMobile.    
 
 Que vamos a hacer en los próximos días?  
+Comenzar a realizar un sitio para realizar la Demo final.  
 
 Que impedimentos surgieron?  
+Ninguno.   
 
 22/12/2022  
 Que hicimos?  
+Finalizar los últimos ajustes realizados en Backend, web y app mobile.   
+Finalizar el sitio para la presentación de la Tesis.   
 
 Que vamos a hacer en los próximos días?  
+El día 23/12 tenemos la presentación de la Tesis.   
 
 Que impedimentos surgieron?  
+Ninguno.   
 
 Review
 23/12/2022  
